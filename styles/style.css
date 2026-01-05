@@ -116,14 +116,16 @@ nav .links a{
     margin-top: 100px;
     text-align: center;
 }
-
-#about_section .about_me h3{
+.section_heading{
+    text-align: center;
+}
+ .section_heading h3{
     font-size: 40px;
     font-weight: 600;
     padding-top: 20px;
 }
 
-#about_section .about_me p{
+.section_heading p{
     color: rgb(132, 184, 230);
     padding: 10px 30px;
 
@@ -133,4 +135,42 @@ nav .links a{
     display: flex;
     justify-content: space-around;
     padding-bottom: 20px;
+}
+
+/* skill section */
+
+#skills{
+    width: 90%;
+    max-width: 1140px;
+    
+    margin: 0 auto;
+    padding-top: 100px;
+    padding-bottom: 50px;
+}
+.skill_cards{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    /* background-color: aliceblue; */
+    gap: 40px;
+    height: 400px;
+}
+
+.skill_cards img{
+    width: 50px;
+    height: 50px;
+    padding-top: 10px;
+}
+.skill_cards p{
+    font-size: 16px;
+    line-height: 30px;
+}
+
+.card_sec{
+    background-color: aliceblue;
+    height: 300px;
+    border-radius: 5px;
+    text-align: center;
+    padding: 5px;
+    box-shadow: 5px 5px 10px rgb(146, 146, 146);
 }
