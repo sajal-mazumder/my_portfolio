@@ -25,14 +25,17 @@
 }
 
 .btn:hover{
-    background-color: rgb(216, 190, 142);
+    background-color: rgba(206, 196, 177, 0.418);
     color: black;
     transition: .5s ease;
 }
 
 header{
-    /* background-color: rgba(219, 173, 107, 0.452); */
+    background-color: rgba(189, 175, 155, 0.452);
     margin-top: 10px;
+    background: url(../images/background/developer.png),        url(../images/background/header_bg.png) ;
+    background-repeat: no-repeat;
+    background-position: top left, bottom right;
 }
 
 .nav_menu{
@@ -66,4 +69,68 @@ nav .links{
 
 nav .links a{
     text-decoration: none;
+    color: rgb(76, 72, 72);
+}
+
+#main_content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    max-width: 80%;
+    margin: 0 auto;
+}
+.hero_content{
+    max-height: 400px;
+}
+#main_content .hero_content h2{
+    font-weight: 600;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+#main_content .hero_content h1{
+    font-weight: bold;
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+#main_content .hero_content p{
+    color: rgb(75, 73, 73);
+    margin-bottom: 20px;
+}
+
+
+#main_content #hero_img img{
+    max-width: 600px;
+    vertical-align: middle;
+}
+#main_content .hero_content button{
+    margin-top: 30px;
+}
+
+/* about section */
+
+#about_section{
+    width: 80%;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: aliceblue;
+    margin-top: 100px;
+    text-align: center;
+}
+
+#about_section .about_me h3{
+    font-size: 40px;
+    font-weight: 600;
+    padding-top: 20px;
+}
+
+#about_section .about_me p{
+    color: rgb(132, 184, 230);
+    padding: 10px 30px;
+
+}
+
+.info_cards{
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 20px;
 }
